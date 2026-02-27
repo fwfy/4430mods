@@ -260,6 +260,11 @@ hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
 metafile = true
 
 [[files]]
+file = "mods/teto-music-and-plushies.pw.toml"
+hash = "1496f5f234aedaf92222095d408b9bb0b9690db85ccbf9ffb8a1b0ae2a8a9dc3"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "952d230caf1d3af68206c802bd1730540320e8d7f3b8ce3af440c3d45b710c3c"
 metafile = true
