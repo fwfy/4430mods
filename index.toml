@@ -155,6 +155,11 @@ hash = "dbd756dd9bb17e6ecebcf2d7052a67a2da1c7dd378bc2089bc154916080fe031"
 metafile = true
 
 [[files]]
+file = "mods/hayflick.pw.toml"
+hash = "fd2e42df2f60b90be46e01f210a585e40f8e596c1db409e7c2238272bf3937c8"
+metafile = true
+
+[[files]]
 file = "mods/immersive-aircraft.pw.toml"
 hash = "4c37eaf3699772d79e57aa0804685acb4ceb65eaee66a285a0039b0397b422b7"
 metafile = true

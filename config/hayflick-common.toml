@@ -1,0 +1,4 @@
+#Whether to prevent tamed mobs from being damaged at all. Default is to prevent harm by players, but especially malevolent players can bypass this with damage sources not attributed to the player, such as pushing the animal into lava/setting it on fire/pouring lava over it.
+immortal = true
+#Should we allow an immortal tamed mob to attack a mob that can't attack back?
+unfair_attacking = false

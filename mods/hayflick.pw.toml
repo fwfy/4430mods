@@ -1,0 +1,8 @@
+name = "hayflick"
+filename = "hayflick-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://codeberg.org/pompompopi/hayflick/releases/download/1.0.0/hayflick-1.0.0.jar"
+hash-format = "sha256"
+hash = "3159c791ae72642db048d712a6c3b5fa5d9db33a9492e8fe8be87b802bf3aaf3"
