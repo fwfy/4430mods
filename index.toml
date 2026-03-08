@@ -37,6 +37,10 @@ file = "config/fml.toml"
 hash = "e79fe3a8ddb568b39721b268deeec42e1f88c831d580b8fb47942fec25031436"
 
 [[files]]
+file = "config/hayflick-common.toml"
+hash = "f685d289b49750504df46019b3e68ba3bee4179ce9236759472384e25309a9e9"
+
+[[files]]
 file = "config/irons_spellbooks-client.toml"
 hash = "52e9446f8cb7d778a86aa1eb632610de982f6e00d98eb9097e4ef3018c3cea15"
 
@@ -85,6 +89,22 @@ file = "config/xaeroworldmap-common.txt"
 hash = "be7330bfe1a41b7cbf3578bef78e5542bccdea1110cf66adb545e564aab23193"
 
 [[files]]
+file = "datapacks/4430mods/chunkloaders/recipe/advanced_chunk_loader.json"
+hash = "db685fa56761321de239a4f445f9d8514514e1c899e666e59c9ce7d1b9677b0f"
+
+[[files]]
+file = "datapacks/4430mods/chunkloaders/recipe/basic_chunk_loader.json"
+hash = "92550f356ae26c789c5187c7a1b44cab0495c09a4405c4f73bfa3d6d3d563aee"
+
+[[files]]
+file = "datapacks/4430mods/chunkloaders/recipe/ultimate_chunk_loader.json"
+hash = "4b1cc4b0dded17cd0ca8a5541d2c5e39a895159e1d9cd2b9f97eb4aaa5081ca2"
+
+[[files]]
+file = "datapacks/4430mods/pack.mcmeta"
+hash = "d4aee762f9ba59b4eaa583bbc2e6cef8d91655fbbee97b279995f350a373b8da"
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
@@ -102,6 +122,11 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "9b1610cd28c49d34ce2fd760d208fb569f0e20055fee4c81ed4da6489b340312"
+metafile = true
+
+[[files]]
+file = "mods/chunk-loaders.pw.toml"
+hash = "f17c5f3623ff4b54f316dd83af970df1f8447a286ffd5f3685efce3e9446e0ca"
 metafile = true
 
 [[files]]
@@ -247,6 +272,16 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "a12227faef5279cf7afbf3520aed9b23438f309ec9b39463aaf7285a84a0fc78"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "0b8161b7e8c71379084080673b304a090e187b1ad45ddc2bb90ebae11f401f6f"
 metafile = true
 
 [[files]]
