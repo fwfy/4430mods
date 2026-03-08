@@ -57,6 +57,14 @@ file = "config/jade/plugins.json"
 hash = "61e1c0b0fd38d919c5ba0368e80e6d7db80ee36d9121623b3df492dce1167475"
 
 [[files]]
+file = "config/lostcities-server.toml"
+hash = "48d24cad2ba2d189eeeb3506c3ade287e17445441baf84b8c96bcd1bf1f1a114"
+
+[[files]]
+file = "config/lostcities/profiles/4430mods.json"
+hash = "b4ebeb6dd58e18909cf8806e282e1f6781a531ff9f0a0e475d0f7ad1ea09693c"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "c136d858abc7e55a4a0690615c1f9996098aba428139790ce2bf5ab51fcf9817"
 
@@ -297,6 +305,11 @@ metafile = true
 [[files]]
 file = "mods/teto-music-and-plushies.pw.toml"
 hash = "1496f5f234aedaf92222095d408b9bb0b9690db85ccbf9ffb8a1b0ae2a8a9dc3"
+metafile = true
+
+[[files]]
+file = "mods/the-lost-cities.pw.toml"
+hash = "1eba5f7c5ee5ea51de8ce7fe5a89e8068a12bb4340ced7296b4d70e170a7a685"
 metafile = true
 
 [[files]]
