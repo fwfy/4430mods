@@ -21,6 +21,10 @@ file = "config/biomesoplenty/biome_toggles.json"
 hash = "1204c73b832b07d81588def230161d03f0385cadfdc670f490fab343f54ef380"
 
 [[files]]
+file = "config/computercraft-server.toml"
+hash = "11a2b0942a8e492a2e2c6a10f1a77a6a0a22133394cccf644b9b014b676668f5"
+
+[[files]]
 file = "config/default_files/server-icon.png"
 hash = "9e42bc90ce4dcea8b54aab719b95ef862028d4e8a5d97220e91e8a13c388ce01"
 

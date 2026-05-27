@@ -1,12 +1,12 @@
 name = "4430 Mods"
 author = "fwfy"
-version = "1.2.0"
+version = "1.2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8a1b9c8450f62eae51d8b5ea1b3516fc2aba9f319fe98b2ab92b4f9608012e57"
+hash = "ff5ba6e5cc733604bf4886472f42cf74072b7c8d40ca8cbdb392cf99d548559b"
 
 [versions]
 minecraft = "1.21.1"
