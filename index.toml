@@ -323,6 +323,11 @@ hash = "0f67fdb37d6ef354f36a1da5805b5c083be21e7367868ec81d29426d94749609"
 metafile = true
 
 [[files]]
+file = "mods/villager-in-a-bucket.pw.toml"
+hash = "3e9c8727137b1c6fc3417153ade02c9a02dce16a6f91440cbf38a610af2f8654"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "8e8279c29671803cae3f9ab39c87956e4a4300fe8f9da9a9222850ca3253fb45"
 metafile = true
