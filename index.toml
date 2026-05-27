@@ -62,7 +62,7 @@ hash = "48d24cad2ba2d189eeeb3506c3ade287e17445441baf84b8c96bcd1bf1f1a114"
 
 [[files]]
 file = "config/lostcities/profiles/4430mods.json"
-hash = "b4ebeb6dd58e18909cf8806e282e1f6781a531ff9f0a0e475d0f7ad1ea09693c"
+hash = "0d408e788e61b1fd1e75dce3dfd6d34fb77b94d1e2ac96226eb1b7a0704c56ba"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -140,6 +140,11 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "9b1610cd28c49d34ce2fd760d208fb569f0e20055fee4c81ed4da6489b340312"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "209446eb003bb59111833db0e0328657a9ffe7d85d6016ddf3ecfd5a2f7e13c5"
 metafile = true
 
 [[files]]
@@ -230,6 +235,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-furniture.pw.toml"
 hash = "2c3b11ad8600d216d09491fc05bfd0c378c648d23f7616f23bbb18716778ff6f"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "5fd6319cbba6abaca989daaca456c052b49f388f7789eb1657fbaf736b4009cb"
 metafile = true
 
 [[files]]
