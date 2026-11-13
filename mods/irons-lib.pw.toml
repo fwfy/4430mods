@@ -1,13 +1,13 @@
 name = "Iron's Lib"
-filename = "irons_lib-1.21.1-1.0.2.jar"
+filename = "irons_lib-1.21.1-2.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/sRMMFgei/irons_lib-1.21.1-1.0.2.jar"
+url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/dgH7P81J/irons_lib-1.21.1-2.3.0.jar"
 hash-format = "sha512"
-hash = "41aaf569abdfa6947ce72c076242b7d794307f37696350a3967e46a7d7390fc3569ce41335497d92e897d555be02c8b878ca43a0a7de039d262d26aedafd013e"
+hash = "74c609a583af1547c36ad39a7f89074a221f106fad5a246810d4921f91d0fc2df5660ef75f47f33e5f546cc51147d78ecbcff883da4a53f24002311697d0a99b"
 
 [update]
 [update.modrinth]
 mod-id = "9nfaJPtX"
-version = "sRMMFgei"
+version = "dgH7P81J"
