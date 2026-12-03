@@ -267,6 +267,11 @@ hash = "c34611496de00d4b9526d5b4288135560d1f84e26d9f90d902563e094d32d533"
 metafile = true
 
 [[files]]
+file = "mods/mekanism.pw.toml"
+hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
+metafile = true
+
+[[files]]
 file = "mods/mes-moogs-end-structures.pw.toml"
 hash = "5191512f2f06987b3a76a474ee834e37f05be0f121d68c6b62166e608b35a754"
 metafile = true
