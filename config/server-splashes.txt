@@ -6,3 +6,5 @@
 Click the join button. I dare you.
 <dark_green>[✔]</dark_green> <green>Malware Downloaded Successfully!</green>
 <b><dark_red>Tornado Warning In Effect</dark_red></b>
+<dark_green>Your IP has been logged! :)</dark_green>
+<gold>Today's Sponsor:</gold><bold><dark_green>GO</dark_green> Transit</bold>
